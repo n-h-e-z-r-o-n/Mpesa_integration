@@ -63,6 +63,6 @@ def initiate_stk_push(
 
 
 
-    print(payload)
+    #print(payload)
 
     return send_post_request(settings.MPESA_STK_PUSH_PATH, payload)
